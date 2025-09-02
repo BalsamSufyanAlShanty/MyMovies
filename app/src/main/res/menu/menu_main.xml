@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- زر تغيير نوع العرض -->
+    <item
+        android:id="@+id/action_toggle_layout"
+        android:title="Toggle Layout"
+        android:icon="@drawable/ic_grid_view"
+        app:showAsAction="always"/>
+
+    <!-- زر مشاهدة التريلر -->
+    <item
+        android:id="@+id/action_trailer"
+        android:title="مشاهدة التريلر"
+        android:orderInCategory="100"
+        app:showAsAction="never"/>
+</menu>

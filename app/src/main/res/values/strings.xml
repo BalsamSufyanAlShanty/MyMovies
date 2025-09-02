@@ -1,0 +1,8 @@
+<resources>
+    <string name="hint_movie_title">Movie Title</string>
+    <string name="hint_movie_genre">Genre</string>
+    <string name="hint_movie_year">Year</string>
+    <string name="btn_save">Save</string>
+    <string name="app_name">My Movies</string>
+
+</resources>
